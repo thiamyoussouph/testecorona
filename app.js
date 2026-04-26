@@ -8,7 +8,7 @@ let score=0
 for (let i = 0; i < questions.length; i++) {
   
     let reponse =prompt(questions[i] + " (oui/non)");
-    if(reponse.toLocaleLowerCase()!=="oui" || reponse.toLocaleLowerCase()!=="non"){
+    if(reponse.toLocaleLowerCase()!="oui" || reponse.toLocaleLowerCase()!="non"){
         alert("reponse invalide , essayez encore !!!!" )
         break;
        
